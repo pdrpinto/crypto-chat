@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilização global inspirada no Perssua */
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 50%, #0d0d0d 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-metallic-gradient border border-silver hover:border-silver-light 
+           text-silver-light font-medium py-3 px-6 rounded-lg 
+           transition-all duration-300 hover:shadow-silver-glow 
+           hover:scale-105 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-charcoal border border-silver-dark hover:border-silver 
+           text-silver font-medium py-3 px-6 rounded-lg 
+           transition-all duration-300 hover:shadow-metallic;
+  }
+  
+  .card-metallic {
+    @apply bg-metallic-gradient border border-silver-dark rounded-xl 
+           shadow-metallic backdrop-blur-sm;
+  }
+  
+  .input-metallic {
+    @apply bg-charcoal border border-silver-dark text-silver-light 
+           placeholder-silver-dark rounded-lg px-4 py-3 
+           focus:border-silver focus:outline-none focus:ring-2 
+           focus:ring-silver/20 transition-all duration-300;
+  }
+}
+

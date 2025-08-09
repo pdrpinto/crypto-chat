@@ -1,0 +1,33 @@
+.env
+*.yml
+*.yaml
+*.json
+*.txt
+*.md
+*.log
+*.csv
+*.tsv
+*.jsonl
+*.idea
+*.vscode
+*.vscodeignore
+*.vscodeignore
+*.cursorrules
+*.cursorignore
+
+
+# Pastas de dependências e build
+node_modules/
+dist/
+build/
+
+# Pastas de logs e temporários
+coverage/
+logs/
+temp/
+tmp/
+cache/
+backup/
+
+# Arquivos específicos do Docker
+.dockerignore
